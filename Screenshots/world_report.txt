@@ -1,0 +1,78 @@
+PASS: Start A is in shadow at 09:00
+PASS: Start A connects to the market eaves (haven)
+PASS: Tutorial: awning folded -> market NOT linked to the plaza
+PASS: Tutorial: awning extended -> market linked to the plaza
+
+Connected groups of havens over the day (awning extended):
+  06:00  {Market Plaza TowerUpper Tower AlleyGate Alley WindGate Mill} {GardenTop GardenGate Garden} {Final}
+  06:20  {Market Plaza TowerUpper Tower AlleyGate Alley WindGate Mill} {GardenTop GardenGate Garden} {Final}
+  06:40  {Market Plaza} {TowerUpper Tower AlleyGate Alley WindGate Mill} {GardenTop GardenGate Garden} {Final}
+  07:00  {Market Plaza} {TowerUpper Tower AlleyGate Alley WindGate Mill} {GardenTop GardenGate Garden} {Final}
+  07:20  {Market Plaza} {TowerUpper Tower AlleyGate Alley WindGate Mill} {GardenTop GardenGate Garden} {Final}
+  07:40  {Market Plaza} {TowerUpper Tower AlleyGate Alley WindGate Mill} {GardenTop GardenGate Garden} {Final}
+  08:00  {Market Plaza} {TowerUpper Tower AlleyGate Alley WindGate Mill} {GardenTop GardenGate Garden} {Final}
+  08:20  {Market Plaza TowerUpper Tower AlleyGate Alley Mill} {GardenTop GardenGate Garden} {WindGate} {Final}
+  08:40  {Market Plaza TowerUpper Tower AlleyGate Alley Mill} {GardenTop GardenGate Garden} {WindGate} {Final}
+  09:00  {Market Plaza} {TowerUpper Tower AlleyGate Alley Mill} {GardenTop GardenGate Garden} {WindGate} {Final}
+  09:20  {Market Plaza} {TowerUpper Tower AlleyGate Alley Mill} {GardenTop GardenGate Garden} {WindGate} {Final}
+  09:40  {Market Plaza} {TowerUpper Tower AlleyGate Alley WindGate Mill} {GardenTop GardenGate Garden} {Final}
+  10:00  {Market Plaza} {TowerUpper Tower AlleyGate Alley WindGate Mill} {GardenTop GardenGate Garden} {Final}
+  10:20  {Market Plaza} {TowerUpper Tower AlleyGate Alley WindGate Mill} {GardenTop GardenGate Garden} {Final}
+  10:40  {Market Plaza} {TowerUpper Tower AlleyGate Alley WindGate Mill} {GardenTop} {GardenGate Garden} {Final}
+  11:00  {Market Plaza} {TowerUpper Tower AlleyGate Alley WindGate Mill} {GardenTop} {GardenGate Garden} {Final}
+  11:20  {Market Plaza} {TowerUpper Tower AlleyGate Alley WindGate Mill} {GardenTop} {GardenGate Garden} {Final}
+  11:40  {Market Plaza} {TowerUpper Tower AlleyGate Alley WindGate Mill} {GardenTop} {GardenGate Garden} {Final}
+  12:00  {Market Plaza} {TowerUpper Tower AlleyGate Alley WindGate Mill} {GardenTop GardenGate Garden} {Final}
+  12:20  {Market Plaza} {TowerUpper Tower AlleyGate Alley WindGate Mill} {GardenTop GardenGate Garden} {Final}
+  12:40  {Market Plaza TowerUpper Tower AlleyGate Alley WindGate Mill} {GardenTop GardenGate Garden} {Final}
+  13:00  {Market Plaza TowerUpper Tower AlleyGate Alley WindGate Mill} {GardenTop GardenGate Garden} {Final}
+  13:20  {Market Plaza TowerUpper Tower AlleyGate Alley WindGate Mill} {GardenTop GardenGate Garden} {Final}
+  13:40  {Market Plaza TowerUpper Tower AlleyGate Alley WindGate Mill} {GardenTop GardenGate Garden} {Final}
+  14:00  {Market Plaza} {TowerUpper Tower AlleyGate Alley WindGate Mill} {GardenTop GardenGate Garden} {Final}
+  14:20  {Market Plaza} {TowerUpper Tower AlleyGate Alley WindGate Mill} {GardenTop GardenGate Garden} {Final}
+  14:40  {Market Plaza GardenTop GardenGate Garden} {TowerUpper Tower AlleyGate Alley WindGate Mill} {Final}
+  15:00  {Market Plaza GardenTop GardenGate Garden} {TowerUpper Tower AlleyGate Alley WindGate Mill} {Final}
+  15:20  {Market Plaza GardenTop GardenGate Garden} {TowerUpper Tower AlleyGate Alley WindGate Mill} {Final}
+  15:40  {Market Plaza TowerUpper Tower AlleyGate Alley WindGate Mill} {GardenTop GardenGate Garden} {Final}
+  16:00  {Market Plaza TowerUpper Tower AlleyGate Alley WindGate Mill} {GardenTop GardenGate Garden} {Final}
+  16:20  {Market Plaza TowerUpper Tower AlleyGate Alley WindGate Mill} {GardenTop GardenGate Garden} {Final}
+  16:40  {Market Plaza TowerUpper Tower AlleyGate Alley WindGate Mill} {GardenTop GardenGate Garden} {Final}
+  17:00  {Market Plaza} {TowerUpper Tower AlleyGate Alley WindGate Mill} {GardenTop GardenGate Garden} {Final}
+  17:20  {Market Plaza TowerUpper Tower AlleyGate Alley WindGate Mill} {GardenTop GardenGate Garden} {Final}
+  17:40  {Market Plaza TowerUpper Tower AlleyGate Alley WindGate Mill} {GardenTop GardenGate Garden} {Final}
+
+Route search (walk while connected, otherwise wait at a haven):
+  Market     reached +0.0 h (09:00)
+  Plaza      reached +0.0 h (09:00)  from Market
+  TowerUpper reached +3.7 h (12:40)  from Market
+  GardenTop  reached +5.7 h (14:40)  from Market
+  Tower      reached +3.7 h (12:40)  from Market
+  AlleyGate  reached +3.7 h (12:40)  from Market
+  Alley      reached +3.7 h (12:40)  from Market
+  WindGate   reached +3.7 h (12:40)  from Market
+  Mill       reached +3.7 h (12:40)  from Market
+  GardenGate reached +5.7 h (14:40)  from Market
+  Garden     reached +5.7 h (14:40)  from Market
+  Final      reached +3.7 h (12:40)  from TowerUpper
+PASS: Every area haven is reachable from the start
+PASS: The Sun Tower summit is reachable from the start
+PASS: The summit is not reachable at the start time (time matters)
+  Districts linked straight to the Sun Tower: Alley, Mill
+PASS: At least two districts lead into the Sun Tower
+  Evening plaza<->north links: 6 samples; still linked without the decks' shadows: 15:40 16:40 17:40
+  Plaza <-> AlleyGate: 06:00 06:20 08:20 08:40 12:40 13:00 13:20 13:40 15:40 16:00 16:20 16:40 17:20 17:40
+  Plaza <-> WindGate: 06:00 06:20 12:40 13:00 13:20 13:40 15:40 16:00 16:20 16:40 17:20 17:40
+  Plaza <-> GardenGate: 14:40 15:00 15:20
+  Panemone arm angles linking WindGate -> Mill:  [12:00] 0 10 70 80  [12:57] 0 10 70 80  [13:55] 0 10 80
+  Windmill link open at 11/27 sampled (time, angle) pairs
+PASS: Windmill blades open the gate->miller link at some angles
+PASS: ...and close it at others
+
+--- Sun Tower ---
+PASS: Without the viaduct and aqueduct, nothing on the ground reaches the tower (4 hours x 4 points)
+PASS: No frozen lift position links the 24 m eaves to the crown (must ride)
+PASS: Tower 12 m eaves connect to the 24 m eaves (stone faces)
+  lift ride: reached the crown after 9.5s at (0.00, 36.59, 40.25), exposed frames 0
+PASS: Lift ride: carried from the 24 m eaves to the goal under the crown
+PASS: Lift ride: never exposed
+Elapsed 225 s

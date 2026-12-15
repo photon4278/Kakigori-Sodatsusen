@@ -1,0 +1,41 @@
+# Unity generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# IDE / solution files (Unity regenerates them)
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Scene backups made by the scene builder (local safety copies only)
+/Assets/Kagemichi/Scenes/Backup/
+/Assets/Kagemichi/Scenes/Backup.meta
+
+# Crash reports / OS
+sysinfo.txt
+crashlytics-build.properties
+.DS_Store
+Thumbs.db
+*.apk
+*.aab
+*.unitypackage

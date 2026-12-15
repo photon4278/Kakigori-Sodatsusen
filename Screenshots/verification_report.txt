@@ -1,0 +1,97 @@
+Sun t=0.40 dirToSun=(-0.245, 0.779, -0.577) elevation=51.2
+PASS: Start A is in shadow (got True)
+PASS: Pa shadow point is shadowed (got True)
+PASS: Pb shadow point is shadowed (got True)
+PASS: Pw shadow point is shadowed (got True)
+    (flood fill 153 ms)
+PASS: A -> goal B (ceiling) connected via wall (got True)
+    (flood fill 204 ms)
+PASS: Awning folded: A -> Pa NOT connected (got False)
+    (flood fill 126 ms)
+PASS: Awning extended: A -> Pa connected (got True)
+    (flood fill 300 ms)
+PASS: Awning extended: A -> Pb NOT connected (0.5 m lit gap) (got False)
+    (flood fill 104 ms)
+PASS: Sign at bridging position: A -> Pw connected (got True)
+    (flood fill 178 ms)
+PASS: Sign moved away: A -> Pw NOT connected (got False)
+  t=0.0s pos=(-0.80, 0.00, 4.45) n=floor presence=InShadow
+  t=1.0s pos=(-0.80, 1.91, 3.00) n=wall presence=InShadow
+  t=2.0s pos=(-0.80, 5.00, 3.21) n=ceiling presence=InShadow
+  t=3.0s pos=(-0.80, 5.00, 6.41) n=ceiling presence=InShadow
+  transition: InnerCorner floor->wall at (-0.80, 0.10, 3.00)
+  transition: InnerCorner wall->ceiling at (-0.80, 5.00, 3.10)
+PASS: Route: climbed a wall (got True)
+PASS: Route: reached a ceiling (got True)
+PASS: Route: never exposed on the way (got False)
+PASS: Route: reached goal B (t=3.2s) (got True)
+PASS: Route: passing under the bridge activated the haven (got True)
+Day sweep:  time  period  elev | A shaded | A->B open | haven shaded
+  06:00 Morning    15.0 | yes | yes | yes
+  06:30 Morning    15.7 | yes | yes | yes
+  07:00 Morning    17.7 | yes | yes | yes
+  07:30 Morning    20.9 |  -  |  -  | yes
+  08:00 Morning    25.0 | yes | yes | yes
+  08:30 Morning    29.8 | yes | yes | yes
+  09:00 Morning    35.0 | yes | yes | yes
+  09:30 Morning    40.2 | yes | yes | yes
+  10:00 Morning    45.0 | yes | yes | yes
+  10:30 Noon       49.1 | yes | yes | yes
+  11:00 Noon       52.3 | yes | yes | yes
+  11:30 Noon       54.3 | yes | yes | yes
+  12:00 Noon       55.0 |  -  |  -  | yes
+  12:30 Noon       54.3 |  -  |  -  | yes
+  13:00 Noon       52.3 | yes |  -  | yes
+  13:30 Afternoon  49.1 | yes |  -  | yes
+  14:00 Afternoon  45.0 | yes |  -  | yes
+  14:30 Afternoon  40.2 |  -  |  -  | yes
+  15:00 Afternoon  35.0 |  -  |  -  | yes
+  15:30 Afternoon  29.8 | yes | yes | yes
+  16:00 Afternoon  25.0 | yes | yes | yes
+  16:30 Dusk       20.9 | yes | yes | yes
+  17:00 Dusk       17.7 | yes | yes | yes
+  17:30 Dusk       15.7 |  -  |  -  | yes
+  A->B open in 15/24 samples
+PASS: Haven under the bridge is shaded at every hour (got True)
+--- Puzzle court (t=0.40) ---
+    (flood fill 152 ms)
+PASS: Court entry (T north) reachable from A (got True)
+PASS: Ferry: no frozen position links entry and P2 (must ride the moving shadow) (got False)
+  ferry ride: end pos (1.54, 0.00, 29.01) after 9.1s, exposed frames 0
+PASS: Ferry: rider crossed the lit square inside the moving shadow (got True)
+PASS: Ferry: rider was never exposed (got True)
+    (flood fill 19 ms)
+PASS: Plank at 90 deg: P2 -> R closed (got False)
+    (flood fill 26 ms)
+PASS: Plank turned twice (E, E) to 180 deg: P2 -> R open (got True)
+PASS: R ceiling is shaded (pergola underside) (got True)
+    (flood fill 42 ms)
+PASS: Sundial at the start time (10:48): R -> goal C closed (got False)
+Sundial sweep (R ceiling -> goal C), 48 samples:
+  open at: 06:15 07:45 08:00 14:00 14:15 14:30 14:45 15:00 15:30 15:45 16:00 16:15 17:00 17:30
+PASS: Sundial gate opens at some hours (14/48) (got True)
+PASS: Sundial gate is closed at other hours (got True)
+--- Small world: start A -> final goal (kiosk) ---
+    (flood fill 199 ms)
+PASS: No devices used, 10:48: A -> final goal closed (got False)
+PASS: Route 2 at 10:48: awning out -> goal open, awning in -> closed (got True)
+PASS: Route 2 at 11:00: awning out -> goal open, awning in -> closed (got True)
+PASS: Route 2 at 11:11: awning out -> goal open, awning in -> closed (got True)
+PASS: Route 2 at 11:24: awning out -> goal open, awning in -> closed (got True)
+PASS: Route 1 at 10:48: A -> court entry (awning folded) (got True)
+PASS: Route 1 at 11:00: A -> court entry (awning folded) (got True)
+PASS: Route 1 at 11:11: A -> court entry (awning folded) (got True)
+PASS: Route 1 at 11:24: A -> court entry (awning folded) (got True)
+PASS: Route 1 at 14:24: R pergola -> final goal via the sundial (awning folded) (got True)
+  bot: waypoint 0 (4.2, 0.0, 3.3) -> at (3.66, 0.00, 3.43) (floor) t=1.4s
+  bot: pressed E at the awning
+  bot: waypoint 1 (5.0, 0.0, 5.5) -> at (4.73, 0.00, 5.09) (floor) t=2.0s
+  bot: waypoint 2 (8.3, 0.0, 6.5) -> at (7.86, 0.00, 6.32) (floor) t=3.1s
+  bot: waypoint 3 (9.6, 0.0, 6.5) -> at (9.13, 0.00, 6.45) (floor) t=3.5s
+  bot: waypoint 4 (12.9, 0.0, 15.2) -> at (12.62, 0.00, 14.65) (floor) t=6.3s
+  bot: waypoint 5 (14.9, 0.0, 19.5) -> at (14.66, 0.00, 18.99) (floor) t=7.8s
+  bot: waypoint 6 (15.9, 0.0, 21.5) -> at (15.84, 0.00, 21.39) (floor) t=8.6s
+  bot: waypoint 7 (15.9, 2.2, 21.3) -> at (15.90, 1.91, 21.30) (wall) t=9.2s
+  bot: waypoint 8 (17.0, 2.5, 22.3) -> at (16.14, 2.50, 21.34) (ceiling) t=12.8s
+PASS: Route 2 playthrough: A -> final goal by bot (12.8s) (got True)
+PASS: Route 2 playthrough: never exposed (got True)

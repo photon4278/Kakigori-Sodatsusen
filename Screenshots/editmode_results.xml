@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="23" result="Passed" total="23" passed="23" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-24 03:51:10Z" end-time="2026-11-24 03:51:10Z" duration="0.454327">
+  <test-suite type="TestSuite" id="1000" name="Kagemichi" fullname="Kagemichi" runstate="Runnable" testcasecount="23" result="Passed" start-time="2026-11-24 03:51:10Z" end-time="2026-11-24 03:51:10Z" duration="0.454327" total="23" passed="23" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1028" name="Kagemichi.Tests.EditMode.dll" fullname="C:/Users/mason/Downloads/Kagemichi/Library/ScriptAssemblies/Kagemichi.Tests.EditMode.dll" runstate="Runnable" testcasecount="23" result="Passed" start-time="2026-11-24 03:51:10Z" end-time="2026-11-24 03:51:10Z" duration="0.446939" total="23" passed="23" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="35408" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1029" name="Kagemichi" fullname="Kagemichi" runstate="Runnable" testcasecount="23" result="Passed" start-time="2026-11-24 03:51:10Z" end-time="2026-11-24 03:51:10Z" duration="0.446170" total="23" passed="23" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1030" name="Tests" fullname="Kagemichi.Tests" runstate="Runnable" testcasecount="23" result="Passed" start-time="2026-11-24 03:51:10Z" end-time="2026-11-24 03:51:10Z" duration="0.445740" total="23" passed="23" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1001" name="CameraTests" fullname="Kagemichi.Tests.CameraTests" classname="Kagemichi.Tests.CameraTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-24 03:51:10Z" end-time="2026-11-24 03:51:10Z" duration="0.062674" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1002" name="ThinPost_IsHiddenButKeepsItsShadow_AndCameraDoesNotZoomIn" fullname="Kagemichi.Tests.CameraTests.ThinPost_IsHiddenButKeepsItsShadow_AndCameraDoesNotZoomIn" methodname="ThinPost_IsHiddenButKeepsItsShadow_AndCameraDoesNotZoomIn" classname="Kagemichi.Tests.CameraTests" runstate="Runnable" seed="236368465" result="Passed" start-time="2026-11-24 03:51:10Z" end-time="2026-11-24 03:51:10Z" duration="0.041798" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1003" name="WideWall_StillPullsTheCameraIn" fullname="Kagemichi.Tests.CameraTests.WideWall_StillPullsTheCameraIn" methodname="WideWall_StillPullsTheCameraIn" classname="Kagemichi.Tests.CameraTests" runstate="Runnable" seed="1254413294" result="Passed" start-time="2026-11-24 03:51:10Z" end-time="2026-11-24 03:51:10Z" duration="0.004153" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1004" name="ChangingShadowTests" fullname="Kagemichi.Tests.ChangingShadowTests" classname="Kagemichi.Tests.ChangingShadowTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-11-24 03:51:10Z" end-time="2026-11-24 03:51:10Z" duration="0.038236" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1005" name="MovingCeiling_CarriesThePlayer" fullname="Kagemichi.Tests.ChangingShadowTests.MovingCeiling_CarriesThePlayer" methodname="MovingCeiling_CarriesThePlayer" classname="Kagemichi.Tests.ChangingShadowTests" runstate="Runnable" seed="97615191" result="Passed" start-time="2026-11-24 03:51:10Z" end-time="2026-11-24 03:51:10Z" duration="0.009593" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1007" name="MovingShadow_ExposesAStillPlayer_ThenRecoversToReachedHaven" fullname="Kagemichi.Tests.ChangingShadowTests.MovingShadow_ExposesAStillPlayer_ThenRecoversToReachedHaven" methodname="MovingShadow_ExposesAStillPlayer_ThenRecoversToReachedHaven" classname="Kagemichi.Tests.ChangingShadowTests" runstate="Runnable" seed="1559508883" result="Passed" start-time="2026-11-24 03:51:10Z" end-time="2026-11-24 03:51:10Z" duration="0.013330" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1008" name="NothingShaded_FallsBackToSpawnPoint" fullname="Kagemichi.Tests.ChangingShadowTests.NothingShaded_FallsBackToSpawnPoint" methodname="NothingShaded_FallsBackToSpawnPoint" classname="Kagemichi.Tests.ChangingShadowTests" runstate="Runnable" seed="977897931" result="Passed" start-time="2026-11-24 03:51:10Z" end-time="2026-11-24 03:51:10Z" duration="0.001181" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1006" name="RotatingSurface_CarriesThePlayerAround" fullname="Kagemichi.Tests.ChangingShadowTests.RotatingSurface_CarriesThePlayerAround" methodname="RotatingSurface_CarriesThePlayerAround" classname="Kagemichi.Tests.ChangingShadowTests" runstate="Runnable" seed="1505500258" result="Passed" start-time="2026-11-24 03:51:10Z" end-time="2026-11-24 03:51:10Z" duration="0.002312" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1009" name="Sun_LightAndGameplayUseTheSameDirection_AndPathIsContinuous" fullname="Kagemichi.Tests.ChangingShadowTests.Sun_LightAndGameplayUseTheSameDirection_AndPathIsContinuous" methodname="Sun_LightAndGameplayUseTheSameDirection_AndPathIsContinuous" classname="Kagemichi.Tests.ChangingShadowTests" runstate="Runnable" seed="530754060" result="Passed" start-time="2026-11-24 03:51:10Z" end-time="2026-11-24 03:51:10Z" duration="0.007602" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1010" name="Sun_OverADay_ShadowAtAPointComesAndGoes" fullname="Kagemichi.Tests.ChangingShadowTests.Sun_OverADay_ShadowAtAPointComesAndGoes" methodname="Sun_OverADay_ShadowAtAPointComesAndGoes" classname="Kagemichi.Tests.ChangingShadowTests" runstate="Runnable" seed="1345917049" result="Passed" start-time="2026-11-24 03:51:10Z" end-time="2026-11-24 03:51:10Z" duration="0.001655" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1011" name="PuzzleMechanicTests" fullname="Kagemichi.Tests.PuzzleMechanicTests" classname="Kagemichi.Tests.PuzzleMechanicTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-24 03:51:10Z" end-time="2026-11-24 03:51:10Z" duration="0.112876" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1014" name="MovingShadowFerry_CarriesAWalkingPlayerAcrossALitGap" fullname="Kagemichi.Tests.PuzzleMechanicTests.MovingShadowFerry_CarriesAWalkingPlayerAcrossALitGap" methodname="MovingShadowFerry_CarriesAWalkingPlayerAcrossALitGap" classname="Kagemichi.Tests.PuzzleMechanicTests" runstate="Runnable" seed="1596109269" result="Passed" start-time="2026-11-24 03:51:10Z" end-time="2026-11-24 03:51:10Z" duration="0.039530" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1013" name="NonWalkableSurface_BlocksEvenWhenShaded" fullname="Kagemichi.Tests.PuzzleMechanicTests.NonWalkableSurface_BlocksEvenWhenShaded" methodname="NonWalkableSurface_BlocksEvenWhenShaded" classname="Kagemichi.Tests.PuzzleMechanicTests" runstate="Runnable" seed="2131394907" result="Passed" start-time="2026-11-24 03:51:10Z" end-time="2026-11-24 03:51:10Z" duration="0.044830" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1012" name="RotatingDevice_BridgesTwoIslands_OnlyWhenTurnedIntoPlace" fullname="Kagemichi.Tests.PuzzleMechanicTests.RotatingDevice_BridgesTwoIslands_OnlyWhenTurnedIntoPlace" methodname="RotatingDevice_BridgesTwoIslands_OnlyWhenTurnedIntoPlace" classname="Kagemichi.Tests.PuzzleMechanicTests" runstate="Runnable" seed="1934981799" result="Passed" start-time="2026-11-24 03:51:10Z" end-time="2026-11-24 03:51:10Z" duration="0.026774" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1015" name="ShadowRulesTests" fullname="Kagemichi.Tests.ShadowRulesTests" classname="Kagemichi.Tests.ShadowRulesTests" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-11-24 03:51:10Z" end-time="2026-11-24 03:51:10Z" duration="0.230170" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1017" name="AttachedShadow_WallsFacingAway_AndCeilings_AreShadowed" fullname="Kagemichi.Tests.ShadowRulesTests.AttachedShadow_WallsFacingAway_AndCeilings_AreShadowed" methodname="AttachedShadow_WallsFacingAway_AndCeilings_AreShadowed" classname="Kagemichi.Tests.ShadowRulesTests" runstate="Runnable" seed="1693346792" result="Passed" start-time="2026-11-24 03:51:10Z" end-time="2026-11-24 03:51:10Z" duration="0.001030" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1016" name="CastShadow_OnFloor_MatchesGeometry" fullname="Kagemichi.Tests.ShadowRulesTests.CastShadow_OnFloor_MatchesGeometry" methodname="CastShadow_OnFloor_MatchesGeometry" classname="Kagemichi.Tests.ShadowRulesTests" runstate="Runnable" seed="118721278" result="Passed" start-time="2026-11-24 03:51:10Z" end-time="2026-11-24 03:51:10Z" duration="0.000814" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1027" name="Exposure_FreezesMovement_ThenReturnsToSafeShadow" fullname="Kagemichi.Tests.ShadowRulesTests.Exposure_FreezesMovement_ThenReturnsToSafeShadow" methodname="Exposure_FreezesMovement_ThenReturnsToSafeShadow" classname="Kagemichi.Tests.ShadowRulesTests" runstate="Runnable" seed="1901300628" result="Passed" start-time="2026-11-24 03:51:10Z" end-time="2026-11-24 03:51:10Z" duration="0.002747" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1025" name="FloorToWall_ClimbsShadowedWall_AndStopsBelowLitRoof" fullname="Kagemichi.Tests.ShadowRulesTests.FloorToWall_ClimbsShadowedWall_AndStopsBelowLitRoof" methodname="FloorToWall_ClimbsShadowedWall_AndStopsBelowLitRoof" classname="Kagemichi.Tests.ShadowRulesTests" runstate="Runnable" seed="38001229" result="Passed" start-time="2026-11-24 03:51:10Z" end-time="2026-11-24 03:51:10Z" duration="0.004196" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1021" name="GapAboveGuaranteedThreshold_IsBlocked" fullname="Kagemichi.Tests.ShadowRulesTests.GapAboveGuaranteedThreshold_IsBlocked" methodname="GapAboveGuaranteedThreshold_IsBlocked" classname="Kagemichi.Tests.ShadowRulesTests" runstate="Runnable" seed="1926422518" result="Passed" start-time="2026-11-24 03:51:10Z" end-time="2026-11-24 03:51:10Z" duration="0.024679" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1018" name="LitGap_BlocksConnection_EvenThoughBothSidesAreDark" fullname="Kagemichi.Tests.ShadowRulesTests.LitGap_BlocksConnection_EvenThoughBothSidesAreDark" methodname="LitGap_BlocksConnection_EvenThoughBothSidesAreDark" classname="Kagemichi.Tests.ShadowRulesTests" runstate="Runnable" seed="577984911" result="Passed" start-time="2026-11-24 03:51:10Z" end-time="2026-11-24 03:51:10Z" duration="0.024382" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1019" name="LitGap_PlayerStopsAtBoundary" fullname="Kagemichi.Tests.ShadowRulesTests.LitGap_PlayerStopsAtBoundary" methodname="LitGap_PlayerStopsAtBoundary" classname="Kagemichi.Tests.ShadowRulesTests" runstate="Runnable" seed="1693768821" result="Passed" start-time="2026-11-24 03:51:10Z" end-time="2026-11-24 03:51:10Z" duration="0.003912" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1020" name="MicroGap_WithinTolerance_IsConnected" fullname="Kagemichi.Tests.ShadowRulesTests.MicroGap_WithinTolerance_IsConnected" methodname="MicroGap_WithinTolerance_IsConnected" classname="Kagemichi.Tests.ShadowRulesTests" runstate="Runnable" seed="521653174" result="Passed" start-time="2026-11-24 03:51:10Z" end-time="2026-11-24 03:51:10Z" duration="0.009837" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1023" name="MovingObject_ConnectsAndDisconnects" fullname="Kagemichi.Tests.ShadowRulesTests.MovingObject_ConnectsAndDisconnects" methodname="MovingObject_ConnectsAndDisconnects" classname="Kagemichi.Tests.ShadowRulesTests" runstate="Runnable" seed="1102275052" result="Passed" start-time="2026-11-24 03:51:10Z" end-time="2026-11-24 03:51:10Z" duration="0.081232" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1022" name="ShadowsOfTwoSeparateObjects_ThatTouch_AreConnected" fullname="Kagemichi.Tests.ShadowRulesTests.ShadowsOfTwoSeparateObjects_ThatTouch_AreConnected" methodname="ShadowsOfTwoSeparateObjects_ThatTouch_AreConnected" classname="Kagemichi.Tests.ShadowRulesTests" runstate="Runnable" seed="2026973250" result="Passed" start-time="2026-11-24 03:51:10Z" end-time="2026-11-24 03:51:10Z" duration="0.031680" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1024" name="SunMovement_CutsAnExistingPath_WhileBothEndsStayDark" fullname="Kagemichi.Tests.ShadowRulesTests.SunMovement_CutsAnExistingPath_WhileBothEndsStayDark" methodname="SunMovement_CutsAnExistingPath_WhileBothEndsStayDark" classname="Kagemichi.Tests.ShadowRulesTests" runstate="Runnable" seed="343236298" result="Passed" start-time="2026-11-24 03:51:10Z" end-time="2026-11-24 03:51:10Z" duration="0.035706" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1026" name="WallToCeiling_CrossesCeiling_AndWrapsOuterEdge" fullname="Kagemichi.Tests.ShadowRulesTests.WallToCeiling_CrossesCeiling_AndWrapsOuterEdge" methodname="WallToCeiling_CrossesCeiling_AndWrapsOuterEdge" classname="Kagemichi.Tests.ShadowRulesTests" runstate="Runnable" seed="1464445612" result="Passed" start-time="2026-11-24 03:51:10Z" end-time="2026-11-24 03:51:10Z" duration="0.006545" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: C:/Users/mason/AppData/LocalLow/DefaultCompany/Kagemichi\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

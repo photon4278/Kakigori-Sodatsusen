@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="2" result="Passed" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-24 03:56:20Z" end-time="2026-11-24 03:56:26Z" duration="5.5000368">
+  <test-suite type="TestSuite" id="1010" name="Kagemichi" fullname="Kagemichi" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-24 03:56:20Z" end-time="2026-11-24 03:56:26Z" duration="5.500037" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1004" name="Kagemichi.Tests.PlayMode.dll" fullname="C:/Users/mason/Downloads/Kagemichi/Library/ScriptAssemblies/Kagemichi.Tests.PlayMode.dll" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-24 03:56:20Z" end-time="2026-11-24 03:56:26Z" duration="5.490602" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="3984" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1005" name="Kagemichi" fullname="Kagemichi" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-24 03:56:20Z" end-time="2026-11-24 03:56:26Z" duration="5.489749" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1006" name="Tests" fullname="Kagemichi.Tests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-24 03:56:20Z" end-time="2026-11-24 03:56:26Z" duration="5.489384" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1001" name="Phase1SceneSmokeTests" fullname="Kagemichi.Tests.Phase1SceneSmokeTests" classname="Kagemichi.Tests.Phase1SceneSmokeTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-24 03:56:20Z" end-time="2026-11-24 03:56:26Z" duration="5.487882" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1002" name="Scene_RunsWithSenseAndDebugViews_WithoutErrors" fullname="Kagemichi.Tests.Phase1SceneSmokeTests.Scene_RunsWithSenseAndDebugViews_WithoutErrors" methodname="Scene_RunsWithSenseAndDebugViews_WithoutErrors" classname="Kagemichi.Tests.Phase1SceneSmokeTests" runstate="Runnable" seed="1479233230" result="Passed" start-time="2026-11-24 03:56:20Z" end-time="2026-11-24 03:56:23Z" duration="2.756486" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1003" name="WorldScene_StartsInShadow_AndRunsWithoutErrors" fullname="Kagemichi.Tests.Phase1SceneSmokeTests.WorldScene_StartsInShadow_AndRunsWithoutErrors" methodname="WorldScene_StartsInShadow_AndRunsWithoutErrors" classname="Kagemichi.Tests.Phase1SceneSmokeTests" runstate="Runnable" seed="1272283253" result="Passed" start-time="2026-11-24 03:56:23Z" end-time="2026-11-24 03:56:26Z" duration="2.715160" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: C:/Users/mason/AppData/LocalLow/DefaultCompany/Kagemichi\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
