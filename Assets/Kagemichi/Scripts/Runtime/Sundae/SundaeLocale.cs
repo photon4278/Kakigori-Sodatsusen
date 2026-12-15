@@ -40,12 +40,16 @@ namespace Kagemichi.Sundae
             Changed?.Invoke();
         }
 
-        /// <summary>OS font that has the glyphs of a language (Windows: 맑은 고딕 / Yu Gothic UI · Meiryo).</summary>
+        /// <summary>Installed OS font with the glyphs of a language (Windows: 맑은 고딕 / Yu Gothic UI, macOS: Apple SD Gothic Neo / Hiragino). Null = Unity default.</summary>
         public static Font FontFor(GameLanguage lang)
         {
             if (lang == GameLanguage.Japanese)
             {
-                if (jaFont == null) jaFont = Font.CreateDynamicFontFromOSFont(new[] { "Yu Gothic UI", "Meiryo UI", "Meiryo", "MS UI Gothic", "MS Gothic", "Arial" }, 16);
+                if (jaFont == null)
+                    jaFont = Kagemichi.Visualization.KagemichiGuiFont.FromOS(
+                        "Yu Gothic UI", "Meiryo UI", "Meiryo", "MS UI Gothic", "MS Gothic",          // Windows
+                        "Hiragino Sans", "Hiragino Kaku Gothic ProN", "ヒラギノ角ゴシック W3",          // macOS
+                        "Noto Sans CJK JP", "Noto Sans JP", "Arial Unicode MS", "Arial");          // Linux / extras
                 return jaFont;
             }
             if (koFont == null) koFont = Kagemichi.Visualization.KagemichiGuiFont.Font;
